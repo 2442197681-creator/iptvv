@@ -9,26 +9,11 @@ ELTV生活英語台,http://220.135.64.124:5050/of-4gtv-4gtv076/index.m3u8?proxy=
 FashionTV 時尚頻道,http://220.135.64.124:5050/of-4gtv-4gtv085/index.m3u8?proxy=true
 國會頻道1,http://220.135.64.124:5050/of-4gtv-4gtv084/index.m3u8?proxy=true
 國會頻道2,http://220.135.64.124:5050/of-4gtv-4gtv085/index.m3u8?proxy=true
-河南联通ysp（120个）
-http://123.9.202.51:10000/relay/ysp-cctv1.m3u8
-
-日本东京都 Oracle云计算数据中心（928）
-http://132.145.120.140:8080/relay/hebtv-10516510.m3u8
-
-浙江杭州电信（712）
-http://115.233.248.83:50580/relay/cztv-107.m3u8
-116.230.255.44
-
-香港TKO数据中心（1583个）
-HongKong Service
-http://201.5.97.247:1905/relay/gdtv-47.m3u8
-
-来自DingFeng XinHui(HongKong) Technology Limited的代理源共有（1582）个（香港）
-http://45.114.109.148:1905/relay/gdtv-47.m3u8
-
-中国香港TKO数据中心
-来自HongKong Service的代理源共有（1582）个
-http://177.210.202.156:1905/relay/gdtv-47.m3u8
-
-上海电信代理（1783个）
-http://116.230.255.241:4010/relay/gdtv-47.m3u8
+河南联通ysp（120个）http://123.9.202.51:10000/relay/ysp-cctv1.m3u8
+日本东京都 Oracle云计算数据中心（928）http://132.145.120.140:8080/relay/hebtv-10516510.m3u8
+浙江杭州电信（712）http://115.233.248.83:50580/relay/cztv-107.m3u8
+香港TKO数据中心（1583个）HongKong Service
+未知http://201.5.97.247:1905/relay/gdtv-47.m3u8
+香港）http://45.114.109.148:1905/relay/gdtv-47.m3u8
+HongKong Service的代理源 http://177.210.202.156:1905/relay/gdtv-47.m3u8
+上海电信代理（个）http://116.230.255.241:4010/relay/gdtv-47.m3u8
